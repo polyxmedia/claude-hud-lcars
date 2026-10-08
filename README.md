@@ -238,7 +238,7 @@ It still works. Empty sections render cleanly with placeholder messages. It's ac
 
 ## The aesthetic
 
-The LCARS design uses the authentic TNG color palette: `#FF9900` orange, `#FFCC99` peach, `#9999FF` periwinkle, `#CC99CC` lavender, `#CC9966` tan, `#FF9966` salmon, `#66CCCC` cyan. Pure black background. The signature rounded elbows connect the sidebar to the top and bottom bars. Navigation buttons have the characteristic pill shape with rounded right edges. Section headers use the Antonio typeface which is the closest web font to the actual Swiss 911 Ultra Compressed used in the show.
+The LCARS design uses the authentic TNG color palette: `#FF9900` orange, `#FFCC99` peach, `#9999FF` periwinkle, `#CC99CC` lavender, `#CC9966` tan, `#FF9966` salmon, `#66CCCC` cyan. Pure black background. The screen is split into two Okuda frames that face each other across a narrow gap. Each elbow joins the sidebar to its bar as one continuous shape, with the concave inner corner from the show, and the bars are broken into coloured segments that end in rounded caps. Navigation buttons are square-cut blocks stacked on black gaps, count bottom-left and label bottom-right, the way they appear on the Enterprise-D. The COMPUTER input runs along the bottom bar of the frame. Section headers use the Antonio typeface which is the closest web font to the actual Swiss 911 Ultra Compressed used in the show.
 
 The detail panel, the response overlay, and the code blocks all render on the black void with the blue left-border accent. Tables get orange header styling. Inline code gets the orange highlight. It's consistent, it's readable, and it looks like something that belongs on the bridge of the Enterprise-D.
 

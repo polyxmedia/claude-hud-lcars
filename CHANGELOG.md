@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here.
 
+## 1.8.0 - 2026-10-09
+
+- UI: rebuilt the frame on canonical Okuda LCARS geometry. The screen is now two panels facing each other across a narrow gap, the classic TNG layout. Each elbow joins its sidebar to its bar as one continuous shape with the concave inner corner, and the bars are broken into coloured segments that end in rounded caps
+- UI: the CLAUDE HUD title now sits in the header elbow, with the data cascade, live counters, ship name, stardate and condition badge beside it
+- UI: sidebar navigation uses square-cut blocks stacked on black gaps, count bottom-left and label bottom-right. The list scrolls without a visible scrollbar and the active section is highlighted
+- UI: the context window meter is inset into the main panel's top bar, and the COMPUTER input is now the frame's bottom bar instead of a fixed overlay
+- UI: removed the decorative second pill column, the floating top-right caps and the old bottom strip
+- UI: counter labels no longer clip, and the COMPUTER response panel docks above the new bottom bar
+- UI: narrower windows keep the full frame and navigation (the sidebar used to disappear below 900px)
+- Ship themes recolour the entire new frame
+- Docs: new README screenshots generated from sample data, and an updated description of the LCARS layout
+
 ## 1.7.1 - 2026-05-08
 
 - Security: `~/.claude/` path containment hardening — replaced naive `startsWith(claudeDir)` with `path.relative` checks so sibling directories like `~/.claude-backup/` can no longer slip past the file-read/open/save guards
