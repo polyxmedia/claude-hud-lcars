@@ -1,5 +1,7 @@
 # claude-hud-lcars
 
+[![ARL check](https://arlcoin.io/api/v1/verifications/0x2713b4ae8d58938b304907041624dbd29cf4103a418e6ec3d2fd49c11bee4ea4/badge.svg)](https://arlcoin.io/verify/?id=0x2713b4ae8d58938b304907041624dbd29cf4103a418e6ec3d2fd49c11bee4ea4)
+
 <p align="center">
   <img src="assets/starfleet.svg" alt="Starfleet" width="120">
 </p>
